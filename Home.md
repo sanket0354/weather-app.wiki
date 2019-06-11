@@ -8,12 +8,12 @@ This Weather application pulls data from three different APIs mentioned below:
 ***
 ## General Concepts:
 
-1. First, a user will type the location he needs to filter in the field provided when the app loads. As he types, a typeahead is then displayed the matching location to the user's entry which is pulled from an API that has a list of locations of the world.
+1. First, a user will type the location he needs to filter in the field provided when the app loads. As he types, a typeahead is then displayed for the matching locations to the user's entry which is pulled from an API that has a list of locations of the world.
 2. Once the user selects a location from the typeahead list, an AJAX call is made to the server to fetch the weather API data. The logic on the server works as follows:
-	* First we check if the location was already requested by someone and is added in the database
+	* Firstly, we check if the location was already requested by someone and is added in the database
 	* if the location exists we check if there is a weather log entry for today's date in the database - This helps us reduce the API calls. Note: For now it only checks if the log is for today or not, but it is totally possible to set the logic in a way that it checks if the weather log was added in the last hour to help us present the most accurate weather data.
 	* if the location does not exist, we then add the location to our database and then request the weather data from three of our API sources. Then this data is added as a separate row in the database
-	* Finally, we create json representation of these data to return to the client. This data looks like:
+	* Finally, we create a JSON representation of these data to return to the client. This data looks like:
 	`{`
 		`"apiux-data": {`
 						`"temperature": "",`

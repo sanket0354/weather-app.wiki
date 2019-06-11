@@ -95,7 +95,7 @@ This Weather application pulls data from three different APIs mentioned below:
 3. Build the application WAR
 	* change the directory to the cloned folder
 	* Run "mvn clean package"
-	* WAR file is produced in target/ folder
+	* WAR file is produced in "target/" folder
 4]. Deploy the war
 	- Copy the war file to <tomcat_installation_directory>/webapps/
 	- restart tomcat

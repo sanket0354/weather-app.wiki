@@ -75,11 +75,11 @@ This Weather application pulls data from three different APIs mentioned below:
 1. Maven installed and added to environment variables
 2. Tomcat 9 installed 
 3. Java 8
-4. PostgreSQL and pgAdmin
+4. PostgreSQL and pgAdmin (Read Step 1 if you don't want to install this)
 5. Git installed
 
 ### Steps:
-1. clone the repository. change to the directory just cloned. change the git branch using "git checkout rewind-local-demo"
+1. clone the repository. change to the directory just cloned. change the git branch using "git checkout rewind-local-demo". Now if you don't want to create the database, you can connect to the AWS database - checkout to a different branch using "git checkout rewind-demo-aws" and then skip step 2.
 2. Create Database
 	* open pgAdmin and create a database with the following information
 		* server: localhost
